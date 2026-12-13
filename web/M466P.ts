@@ -61,7 +61,7 @@ const tp = (v: number) => `${v < 0 ? '-' : ' '}${Math.abs(v).toFixed(1)} dBTP`;
  */
 export function m466p(id: string, labels: TapeStore, rackBreak = false): InsertFace {
   return {
-    id, label: 'PEAK LIMITER', groups: [], panel: PANEL, rackBreak,
+    id, label: 'LIMITER', groups: [], panel: PANEL, rackBreak,
     // GR on the VU as the M466M reads it: 0 VU = none, −20 = 20 dB taken.
     meters: (live) => (live ? { ...live.meters, vu: -(+(live.meters.gr_db ?? 0)) } : {}),
     html: (s: Record<string, Setting>) => ({
