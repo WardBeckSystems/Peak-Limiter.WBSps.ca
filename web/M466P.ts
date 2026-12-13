@@ -66,7 +66,7 @@ export function m466p(id: string, labels: TapeStore, rackBreak = false): InsertF
     meters: (live) => (live ? { ...live.meters, vu: -(+(live.meters.gr_db ?? 0)) } : {}),
     html: (s: Record<string, Setting>) => ({
       // The user's name for the module (user, yellow = user label, 8 letters); blank shows the model.
-      label: `<span class="pl-label" data-pl-label="${id}" role="button" tabindex="0" title="Click: name it (8 letters)">${dotName(labels.text[id] || id, 8, 'pl-dm', 'yellow')}</span>`,
+      label: `<span class="pl-label" data-level-label="${id}" role="button" tabindex="0" title="Click: name it (8 letters)">${dotName(labels.text[id] || id, 8, 'pl-dm', 'yellow')}</span>`,
       ceil: dotName(tp(+(s.ceiling_dbtp ?? -1)), 9, 'pl-dm'),
     }),
   };
