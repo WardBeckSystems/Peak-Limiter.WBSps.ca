@@ -1,5 +1,13 @@
 # M466P Peak Limiter Module
 
+> **Retired 2026-12-13|59: consolidated into the [M466L](https://github.com/WardBeckSystems/Compressor.WBSps.ca)**
+> (the limiter of the M466 family; its face `web/M466parts.ts` in Compressor.WBSps.ca, its DSP in
+> [Ward-Beck-Plugin-Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core) `inserts/src/truepeak.rs` and
+> `m466parts.rs`). The M466L's TRUE PEAK key does everything this module did: CEILING dBTP, LOOK-AHEAD (the latency,
+> to the sample), RELEASE, DRIVE, LINK; a saved M466P loads as an M466L in TRUE PEAK with the same settings. The XTM's
+> LEVEL rack holds ten M466Ls (M466L.11 … M466L.20) where the M466Ps stood. This repository is archived and kept for
+> its history; nothing builds from it any more.
+
 A look-ahead limiter on the **true peak**, for the Ward-Beck XTM and the Ward-Beck Audio Tap. The last thing before a
 transmitter, the programme feed to air, a streaming encoder or the PA: it catches every peak, measured as true peak
 (ITU-R BS.1770-4 Annex 2, 4× oversampled), so a delivery rule of −1 dBTP, or any CEILING, is met.
